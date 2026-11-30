@@ -102,8 +102,8 @@ Arduino-Bluetooth-RC-Car/
 - Hardware prototype: Completed
 - Bluetooth control: Demonstrated
 - Obstacle avoidance: Demonstrated
-- Source code: Reconstructed; hardware testing pending
-- Technical documentation: In progress
+- Source code: Reconstructed; hardware tested
+- Technical documentation: Completed
 
 ## Future Improvements
 
