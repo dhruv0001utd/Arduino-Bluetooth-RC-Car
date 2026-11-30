@@ -44,5 +44,4 @@ The hardware supports two main functions:
 - Autonomous obstacle detection and avoidance using the ultrasonic sensor and servo motor.
 
 ## 4. Notes
-
 Component models, electrical specifications, pin connections and power requirements should be verified against the actual hardware before final testing.
