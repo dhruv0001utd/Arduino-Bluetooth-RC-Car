@@ -4,7 +4,7 @@ This folder contains photographs and demonstration videos of the Arduino Bluetoo
 
 ## Hardware Photograph
 
-![RC Car Hardware](rc-car-hardware.jpg.jpeg)
+![RC Car Hardware](rc-car-hardware.jpg)
 
 ## Demonstration Videos
 
