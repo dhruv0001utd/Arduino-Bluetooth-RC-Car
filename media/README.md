@@ -1,11 +1,25 @@
 # Project Media
 
-This folder contains visual demonstrations of the Arduino RC car project.
+This folder contains photographs and demonstration videos of the Arduino Bluetooth Controlled RC Car with Obstacle Avoidance.
 
-## Media Contents
-- RC Car Hardware Photographs
-- Bluetooth Control Demonstration
-- Obstacle Avoidance Demonstration
-- Final Project Demonstration
+## Hardware Photograph
 
-Photographs and videos will be added to showcase the physical implementation and working functionality of the project.
+![RC Car Hardware](rc-car-hardware.jpg.jpeg)
+
+## Demonstration Videos
+
+### 1. Bluetooth Control
+
+Demonstrates wireless vehicle movement using an Android mobile application and HC-05 Bluetooth module.
+
+### 2. Autonomous Obstacle Avoidance
+
+Demonstrates ultrasonic obstacle detection and servo-assisted direction scanning.
+
+## Project Highlights
+
+- Four-wheel robotic vehicle
+- Arduino Uno-based control
+- Bluetooth wireless communication
+- Ultrasonic distance sensing
+- Automatic obstacle avoidance
